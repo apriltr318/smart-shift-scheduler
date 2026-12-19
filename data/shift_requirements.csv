@@ -1,0 +1,4 @@
+shift,start,end,required,min_senior
+Pagi,07:00,15:00,5,1
+Siang,15:00,23:00,4,1
+Malam,23:00,07:00,3,1

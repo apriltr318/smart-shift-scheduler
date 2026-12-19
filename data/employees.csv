@@ -1,0 +1,16 @@
+id,name,skill,preferred_shift,avoid_shift,unavailable_days
+E01,Andi Pratama,Senior,Pagi,Malam,
+E02,Budi Santoso,Senior,Pagi,Tidak ada,Minggu
+E03,Citra Lestari,Menengah,Siang,Malam,
+E04,Dewi Anggraini,Junior,Pagi,Malam,Sabtu
+E05,Eko Wijaya,Senior,Malam,Pagi,
+E06,Fitri Handayani,Menengah,Siang,Malam,Rabu
+E07,Gunawan Saputra,Junior,Malam,Pagi,
+E08,Hana Permata,Menengah,Pagi,Tidak ada,Senin;Jumat
+E09,Irfan Hakim,Senior,Siang,Malam,
+E10,Joko Susilo,Junior,Bebas,Tidak ada,Kamis
+E11,Kartika Sari,Menengah,Siang,Malam,
+E12,Lukman Hidayat,Junior,Malam,Pagi,Selasa;Sabtu
+E13,Maya Putri,Senior,Bebas,Tidak ada,
+E14,Nanda Kusuma,Menengah,Pagi,Malam,Jumat
+E15,Oki Firmansyah,Junior,Bebas,Tidak ada,Senin
