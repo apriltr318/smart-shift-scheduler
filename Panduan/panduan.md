@@ -62,7 +62,7 @@ Hasilnya harus berupa nomor versi, misalnya `Python 3.13.x`. Jika muncul pesan *
 2. Buka PowerShell **biasa** (bukan *Run as administrator*) lalu masuk ke folder hasil ekstraksi. Tanda kutip wajib bila nama folder mengandung spasi. Ganti jalurnya sesuai lokasi Anda:
 
 ```powershell
-cd "D:\Semester 3\Algoritma Genetika\Projek\smart-shift-scheduler"
+cd /d "D:\Semester 3\Algoritma Genetika\smart-shift-scheduler"
 dir app.py
 ```
 
